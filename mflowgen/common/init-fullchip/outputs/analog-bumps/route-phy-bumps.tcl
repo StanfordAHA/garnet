@@ -242,7 +242,7 @@ proc bump2aio { net b args } {
         # deselectAll; editSelect -layer AP; deleteSelectedFromFPlan
 
         # Remove previous attempt(s) if necessary
-        set pad pad ANAIOPAD_$net
+        set pad ANAIOPAD_$net
         set bump [dbGet top.bumps.name $b]; # this way arg can be wildcard e.g. '*26.15'
         editDelete -net $net; # Removes (all) prev routes related to $net
         unassignBump -byBumpName $bump
